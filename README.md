@@ -4,8 +4,6 @@ An Android app that installs **[nbtevo-carplay-advanced](https://github.com/st1n
 
 It connects to the car, turns on SSH, backs up every file it is about to change, installs the release you pick, and can put the original files back later.
 
-**Current version: 1.8.3** (package `dev.nbtevo.carplay`)
-
 > [!WARNING]
 > Use this only on a car you own, and at your own risk. Park with stable power (engine running or a battery charger connected) before installing or restoring. New builds are checked before release but are not tested on every car. Always keep your backups.
 
