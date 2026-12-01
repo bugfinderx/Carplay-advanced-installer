@@ -68,7 +68,12 @@ It connects to the car, turns on SSH, backs up every file it is about to change,
 
 ## Download and install the app
 
-1. Open the [Releases page](https://github.com/Ghackt/Carplay-advanced-installer/releases) and download the latest `CarPlay_Advanced_Installer_<version>.apk`.
+1. Open the [Releases page](https://github.com/Ghackt/Carplay-advanced-installer/releases)
+
+Or
+
+2. Open The [Releases page](https://github.com/bugfinderx/Carplay-advanced-installer/releases)
+and download the latest `CarPlay_Advanced_Installer_<version>.apk`.
 2. Open the APK on your phone. If Android asks, allow installs from your browser or file manager.
 3. Optional but recommended: when the app asks, allow **All files access**. Your backups are then also saved to `Documents/CarPlayAdvancedInstaller`, so they survive uninstalling or reinstalling the app.
 
