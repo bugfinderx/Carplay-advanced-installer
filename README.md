@@ -7,7 +7,7 @@ It connects to the car, turns on SSH, backs up every file it is about to change,
 > [!WARNING]
 > Use this only on a car you own, and at your own risk. Park with stable power (engine running or a battery charger connected) before installing or restoring. New builds are checked before release but are not tested on every car. Always keep your backups.
 
-> **This Program was redesigned by Github @Ghackt. DO NOT SELL MY SOFTWARE.**
+> **This Program was redesigned by Github @bugfinderx @Ghackt. DO NOT SELL MY SOFTWARE.**
 
 ---
 
