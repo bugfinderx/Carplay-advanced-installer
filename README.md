@@ -1,6 +1,6 @@
 # CarPlay Advanced Installer
 
-An Android app that installs **[nbtevo-carplay-advanced](https://github.com/st1ng/nbtevo-carplay-advanced)** on a BMW **NBT Evo (ID5)** head unit, without typing SSH commands by hand.
+An Android app that installs **[nbtevo-carplay-advanced](https://github.com/st1ng/nbtevo-carplay-advanced)** on a BMW **NBT Evo (ID5)(ID6)** head unit, without typing SSH commands by hand.
 
 It connects to the car, turns on SSH, backs up every file it is about to change, installs the release you pick, and can put the original files back later.
 
