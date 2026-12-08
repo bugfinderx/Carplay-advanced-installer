@@ -137,6 +137,14 @@ The full plugin mode is only allowed on builds checked against known file finger
 | `ID5_1703-490-1650ZD_Build_139` | Supported |
 | `ID5_1807-490-1809H_Build_29` | Matched by the HMI binary; any CarPlay library version |
 | `ID5_1903-490-1837J_Build_41` | HMI binary, CarPlay library and `mm-ipod` must all match. If `mm-ipod` is a different version, the full plugin is blocked because it isn't safe there. |
+HMI	Build	
+006_006_006	ID5_1703-490-1650ZD Build 139 (MINI F54, 8.8")	tested in a car
+006_017_006	ID5_1803-510-1749MA Build 71	not tried in a car yet
+NBTevo_ID5_1607_Release	ID5_1607-490-1610T Build 153 (BMW F20)	mapped by a contributor from a car's HMI; full-screen CarPlay on the BMW common layout (the 900 px slot widened to the 1440 design screen, side panel moved off), tested in a car; the MINI layout of that build has no CarPlay state to widen
+NBTevo_ID5_1811_Release	ID5_1811-490-1827D Build 34 (BMW F32)	mapped by a contributor from a car's HMI; HUD directions and knob tilts tested in a car, Full-screen CarPlay not tried yet
+NBTevo_ID5_1803_Release	ID5_1803-510-1749I Build 66 (BMW F30)	the installer's scan of a car's HMI, with which the full install ran in that car (above)
+NBTevo_ID5_1903_Release	ID5_1903-490-1837J Build 41 (BMW F25, F36)	mapped from a car's HMI (HmiMain3D 027cf939...); full mode not tried in a car yet. Another HmiMain3D of the same build name exists (233ac909..., issue #27): it goes through the scan
+NBTevo_ID5_1807_Release	ID5_1807-490-1809H Build 29 (BMW F10/F11 retrofit)	mapped from a car's HMI (006_017_006's code moved); full mode not tried in a 
 
 Other builds can still be scanned and installed in the safer mode, but only after you confirm.
 
