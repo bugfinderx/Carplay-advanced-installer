@@ -9,7 +9,8 @@
 <img width="1500" height="1164" alt="3_android_auto_size_mockup" src="https://github.com/user-attachments/assets/5e7b7e7f-5f2d-4b9b-b0ee-0e4ebcc29838" />
 <img width="1500" height="1164" alt="4_full_mockup" src="https://github.com/user-attachments/assets/d3d5ec59-57a1-4b5d-86dc-fbb6262d989d" />
 <img width="1500" height="1164" alt="5_music_card_mockup" src="https://github.com/user-attachments/assets/1808ca5d-91ca-4fa2-994e-dcd4aec3419b" />
-<img width="1500" height="1366" alt="6_settings_menu_before_after" src="https://github.com/user-attachments/assets/5cfa6d21-f165-4740-bd44-39b2a91532
+<img width="1500" height="1366" alt="6_settings_menu_before_after" src="https://github.com/user-attachments/assets/5cfa6d21-f165-4740-bd44-39b2a91532" />
+
 # CarPlay Advanced Installer
 
 An Android app that installs **[nbtevo-carplay-advanced](https://github.com/st1ng/nbtevo-carplay-advanced)** As well as My Releases on a BMW **NBT Evo (ID5)(ID6)** head unit, without typing SSH commands by hand.
