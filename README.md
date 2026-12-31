@@ -6,13 +6,6 @@
 <img width="1940" height="790" alt="4_before_and_after" src="https://github.com/user-attachments/assets/517ef58c-03f4-46ee-bb00-8e47d0b16b34" />
 <img width="1460" height="710" alt="3_map" src="https://github.com/user-attachments/assets/84da559f-48d6-4d01-94a2-5597937b8170" />
 <img width="1460" height="710" alt="2_song_title" src="https://github.com/user-attachments/assets/c07f0548-562e-4b3b-8f2f-489a6145907d" />
-<img width="1460" height="710" alt="1_directions" src="https://github.com/user-attachments/assets/44263bd6-c8fb-4509-ab2d-3427b3b890f2" />
-<img width="1820" height="820" alt="1_turn_card_before_after_mockup" src="https://github.com/user-attachments/assets/8618aa51-5c93-4e2e-a211-a0060d747fd2" />
-<img width="1500" height="1164" alt="2_clean_edges_mockup" src="https://github.com/user-attachments/assets/405a922c-cd67-4430-9974-213b0e6c63ea" />
-<img width="1500" height="1164" alt="3_android_auto_size_mockup" src="https://github.com/user-attachments/assets/5e7b7e7f-5f2d-4b9b-b0ee-0e4ebcc29838" />
-<img width="1500" height="1164" alt="4_full_mockup" src="https://github.com/user-attachments/assets/d3d5ec59-57a1-4b5d-86dc-fbb6262d989d" />
-<img width="1500" height="1164" alt="5_music_card_mockup" src="https://github.com/user-attachments/assets/1808ca5d-91ca-4fa2-994e-dcd4aec3419b" />
-<img width="1140" height="748" alt="4_map_zoom_menu" src="https://github.com/user-attachments/assets/9c3eb0e7-6447-41e8-b12f-1aae86d46e92" />
 
 
 # CarPlay Advanced Installer
