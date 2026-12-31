@@ -6,7 +6,11 @@
 <img width="1940" height="790" alt="4_before_and_after" src="https://github.com/user-attachments/assets/517ef58c-03f4-46ee-bb00-8e47d0b16b34" />
 <img width="1460" height="710" alt="3_map" src="https://github.com/user-attachments/assets/84da559f-48d6-4d01-94a2-5597937b8170" />
 <img width="1460" height="710" alt="2_song_title" src="https://github.com/user-attachments/assets/c07f0548-562e-4b3b-8f2f-489a6145907d" />
-
+<img width="1600" height="720" alt="1-menu-mockup" src="https://github.com/user-attachments/assets/2b400869-2125-4924-9e95-cf5a969d4d6c" />
+<img width="1600" height="720" alt="2-software-update-mockup" src="https://github.com/user-attachments/assets/186e70cd-86bb-4b3e-b5a3-86eb960291da" />
+<img width="1600" height="720" alt="3-confirm-mockup" src="https://github.com/user-attachments/assets/f79c4ce1-a93b-4fba-bf64-0bf9fc315c97" />
+<img width="1600" height="720" alt="4-installing-mockup" src="https://github.com/user-attachments/assets/1bf54ba6-cdf0-4ee0-8fef-1ade685cffd9" />
+<img width="1600" height="720" alt="5-finished-mockup" src="https://github.com/user-attachments/assets/c3ee92b3-dd3d-4fd3-96bb-666090986c2b" />
 
 # CarPlay Advanced Installer
 
