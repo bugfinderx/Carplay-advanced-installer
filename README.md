@@ -1,3 +1,6 @@
+<img width="2728" height="642" alt="2_zoom_automatic_mockup" src="https://github.com/user-attachments/assets/670abde9-cc1e-423d-acae-7be69a0f81c0" />
+<img width="1814" height="1170" alt="1_zoom_levels_mockup" src="https://github.com/user-attachments/assets/974ad47b-f305-4643-8736-c0431ba6bfd7" />
+<img width="1500" height="960" alt="3_zoom_with_every_map_size" src="https://github.com/user-attachments/assets/2caa3f5b-de4e-4886-bb26-6a6731de43da" />
 <img width="1940" height="790" alt="6_lane_safeguard" src="https://github.com/user-attachments/assets/a0fa570e-062d-42ef-ad2b-4ab7be934bf5" />
 <img width="1300" height="470" alt="5_menu" src="https://github.com/user-attachments/assets/a407c60a-1a67-4645-8d83-c77097198666" />
 <img width="1940" height="790" alt="4_before_and_after" src="https://github.com/user-attachments/assets/517ef58c-03f4-46ee-bb00-8e47d0b16b34" />
