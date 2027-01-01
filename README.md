@@ -309,7 +309,7 @@ The key used for the official releases is **not** included. An APK you sign your
 
 ## Credits
 
-All original work belongs to its authors:
+All pre 2.0.0 work belongs to its authors:
 
 - **[@st1ng](https://github.com/st1ng)**: author of [nbtevo-carplay-advanced](https://github.com/st1ng/nbtevo-carplay-advanced), the plugin this app installs.
 - **[@Sq00ky](https://github.com/Sq00ky)**: [Supra-iDrive6-Android-Auto](https://github.com/Sq00ky/Supra-iDrive6-Android-Auto), the source of the original NBTEvo Release Manager app.
